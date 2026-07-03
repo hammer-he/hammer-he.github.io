@@ -14,8 +14,10 @@
   --bg:         #FAFAF7;
   --card:       #ffffff;
 
-  --serif:      "Source Serif Pro", "Times New Roman", Georgia, serif;
-  --sans:       "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  /* System-font stacks (no Google Fonts — fast in CN, no network blocking) */
+  --serif:      Georgia, "Times New Roman", "Songti SC", "STSong", "SimSun", "宋体", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+  --sans:       -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", "Helvetica Neue", Arial, "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
+  --mono:       ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Courier New", monospace;
 }
 
 * { box-sizing: border-box; }
@@ -120,18 +122,18 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
    ============================================================ */
 .hero {
   display: grid;
-  grid-template-columns: 1fr 220px;   /* photo on the right */
-  gap: 40px;
-  align-items: start;
-  padding-bottom: 36px;
+  grid-template-columns: 1fr 240px;   /* photo on the right */
+  gap: 56px;
+  align-items: center;                /* vertical centering — balances photo & text */
+  padding: 24px 0 48px;
   border-bottom: 1px solid var(--rule-soft);
 }
-.hero-body  { grid-column: 1; grid-row: 1; padding-top: 4px; }
+.hero-body  { grid-column: 1; grid-row: 1; }
 .hero-photo { grid-column: 2; grid-row: 1; }
 
 .hero-photo {
-  width: 220px;
-  height: 280px;
+  width: 240px;
+  height: 300px;
   background: #e3e6ea;
   background-image: url("photo.jpg");
   background-size: cover;
@@ -141,15 +143,15 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
 
 .hero-name {
   font-family: var(--serif);
-  font-size: 40px;
+  font-size: 52px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  margin: 0 0 4px;
-  line-height: 1.1;
+  margin: 0 0 22px;
+  line-height: 1.05;
 }
 .hero-name-cn {
   font-family: var(--serif);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 500;
   color: var(--ink-soft);
   margin-left: 10px;
@@ -163,19 +165,19 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
   margin: 0 0 18px;
 }
 .hero-intro {
-  font-size: 15.5px;
+  font-size: 16.5px;
   color: var(--ink-soft);
-  margin: 0 0 16px;
-  line-height: 1.7;
+  margin: 0 0 22px;
+  line-height: 1.85;
 }
 .hero-meta {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
-  font-size: 13.5px;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
   color: var(--ink-soft);
-  margin-top: 14px;
-  padding-top: 14px;
+  margin-top: 16px;
+  padding-top: 16px;
   border-top: 1px dashed var(--rule-soft);
 }
 .hero-meta .label {
@@ -429,6 +431,99 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
 }
 
 /* ============================================================
+   CERT GRID  (horizontal certificate layout)
+   ============================================================ */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 4px;
+  padding: 0;
+  list-style: none;
+}
+.entry-single {
+  margin-bottom: 10px;
+  padding-left: 0;
+}
+
+/* ============================================================
+   RESEARCH CARD  (achievements page)
+   ============================================================ */
+.research {
+  border: 1px solid var(--rule-soft);
+  background: var(--card);
+  border-left: 3px solid var(--accent);
+  padding: 22px 26px;
+  margin-bottom: 22px;
+}
+.research-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+.research-title {
+  font-family: var(--serif);
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.research-meta {
+  font-style: italic;
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.research-fields {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  column-gap: 18px;
+  row-gap: 10px;
+}
+.research-fields .k {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.research-fields .v {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+.research-fields .v.placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+.entry-single .entry-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cert-grid li {
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--rule-soft);
+  border-left: 3px solid var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+}
+@media (max-width: 800px) {
+  .cert-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .cert-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
    TECH STACK BARS  (data science page)
    ============================================================ */
 .tech-grid {
@@ -518,6 +613,206 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
   font-size: 14px;
   color: var(--ink-soft);
   line-height: 1.55;
+}
+.project-grid .v.placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ============================================================
+   PIPELINE  (4-stage workflow visualization)
+   ============================================================ */
+.pipeline {
+  margin-top: 28px;
+  position: relative;
+}
+.pipeline-stage {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 22px;
+  margin-bottom: 18px;
+  position: relative;
+}
+.pipeline-stage:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 35px;
+  top: 72px;
+  bottom: -18px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent) 0%, var(--rule-soft) 100%);
+}
+.pipeline-num {
+  width: 72px;
+  height: 72px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  z-index: 1;
+  position: relative;
+}
+.pipeline-num .lbl {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  margin-top: 4px;
+  opacity: 0.75;
+}
+.pipeline-card {
+  background: var(--card);
+  border: 1px solid var(--rule-soft);
+  border-left: 3px solid var(--accent);
+  padding: 20px 26px;
+}
+.pipeline-stage-title {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.pipeline-stage-sub {
+  font-style: italic;
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.pipeline-stage-body {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+.pipeline-stage-body ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.pipeline-stage-body li {
+  margin-bottom: 4px;
+}
+.pipeline-stage-body li::marker { color: var(--accent); }
+.pipeline-stage-body .placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+.pipeline-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.pipeline-tags .tag {
+  font-size: 11.5px;
+  padding: 2px 8px;
+  letter-spacing: 0.04em;
+}
+
+/* ============================================================
+   CYCLE  (circular 4-stage framework diagram)
+   ============================================================ */
+.cycle-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 28px 0 8px;
+}
+.cycle {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+}
+.cycle-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.cycle-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-family: var(--serif);
+  z-index: 1;
+}
+.cycle-center .label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.cycle-center .title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.3;
+  max-width: 160px;
+}
+.cycle-node {
+  position: absolute;
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(11, 37, 69, 0.06);
+  z-index: 2;
+}
+.cycle-node.top    { top: 0;          left: 50%;       transform: translateX(-50%); }
+.cycle-node.right  { right: 0;        top: 50%;        transform: translateY(-50%); }
+.cycle-node.bottom { bottom: 0;       left: 50%;       transform: translateX(-50%); }
+.cycle-node.left   { left: 0;         top: 50%;        transform: translateY(-50%); }
+
+.cycle-num {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.cycle-title-cn,
+.cycle-title-en {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.cycle-title-en { font-family: var(--serif); }
+.cycle-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 5px;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+@media (max-width: 560px) {
+  .cycle { max-width: 100%; }
+  .cycle-node { width: 130px; height: 130px; padding: 10px; }
+  .cycle-num { font-size: 22px; }
+  .cycle-title-cn, .cycle-title-en { font-size: 13px; }
+  .cycle-center .title { font-size: 15px; max-width: 140px; }
 }
 
 /* ============================================================
