@@ -929,3 +929,94 @@ html[data-lang="cn"] .lang-cn.block { display: block; }
   line-height: 1.7;
 }
 .cv-inline strong { color: var(--ink); }
+
+/* ============================================================
+   MOBILE  (stack multi-column layouts on narrow screens)
+   ============================================================ */
+@media (max-width: 720px) {
+  /* nav: allow links to wrap instead of overflowing */
+  .nav-inner {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+  .lang-switch {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .page { padding: 32px 20px 64px; }
+
+  /* hero: photo on top, text below */
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 12px 0 36px;
+  }
+  .hero-photo {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+    width: 180px;
+    height: 225px;
+  }
+  .hero-body {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .hero-name { font-size: 34px; }
+  .hero-name-cn { display: block; margin: 8px 0 0; }
+  .page-title { font-size: 26px; }
+
+  /* role spectrum: 4 columns → vertical list */
+  .spectrum { grid-template-columns: 1fr; }
+  .spectrum-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .spectrum-cell:last-child { border-bottom: none; }
+  .spectrum-cell::after {
+    content: "↓";
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: -9px;
+    transform: translateX(-50%);
+  }
+
+  /* two-column blocks → single column */
+  .cert-columns { grid-template-columns: 1fr; gap: 20px; }
+  .tech-grid { grid-template-columns: 1fr; gap: 4px; }
+  .medals { grid-template-columns: 1fr; }
+
+  .tech-row { grid-template-columns: 110px 1fr 52px; }
+
+  /* headings with right-aligned dates: let them wrap */
+  .entry-head, .research-head, .project-head {
+    flex-wrap: wrap;
+    gap: 2px 16px;
+  }
+
+  /* label/value grids → stacked */
+  .kv { grid-template-columns: 1fr; row-gap: 2px; }
+  .kv .k { margin-top: 10px; }
+  .kv .k:first-child { margin-top: 0; }
+  .research-fields, .project-grid { grid-template-columns: 1fr; row-gap: 2px; }
+  .research-fields .v, .project-grid .v { margin-bottom: 8px; }
+
+  .research, .project { padding: 18px 16px; }
+
+  /* pipeline: smaller stage circles */
+  .pipeline-stage { grid-template-columns: 52px 1fr; gap: 14px; }
+  .pipeline-num { width: 52px; height: 52px; font-size: 20px; }
+  .pipeline-num .lbl { display: none; }
+  .pipeline-stage:not(:last-child)::after { left: 25px; top: 52px; }
+  .pipeline-card { padding: 16px 18px; }
+
+  .cv-actions { flex-wrap: wrap; }
+}
