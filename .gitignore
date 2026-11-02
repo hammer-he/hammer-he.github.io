@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# 上线前与何晨苗核对用，不发布
+上线前确认清单.md

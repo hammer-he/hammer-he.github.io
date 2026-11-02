@@ -1,284 +1,236 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV — Chenmiao He</title>
-  <link rel="stylesheet" href="styles.css" />
-  <script src="lang.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="description" content="One-page CV of Chenmiao He: education, performance testing for professional teams, boxing coaching and competition management, research, skills and contact.">
+<meta name="author" content="Chenmiao He">
+<title>CV · Chenmiao He 何晨苗</title>
+<link rel="canonical" href="https://hammer-he.github.io/cv.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="CV · Chenmiao He 何晨苗">
+<meta property="og:description" content="One-page CV of Chenmiao He: education, performance testing for professional teams, boxing coaching and competition management, research, skills and contact.">
+<meta property="og:image" content="https://hammer-he.github.io/photo.jpg">
+<meta property="og:url" content="https://hammer-he.github.io/cv.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+<link rel="stylesheet" href="styles/adaptive.css">
+<noscript><link rel="stylesheet" href="styles/nojs.css"></noscript>
+<script src="js/lang.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/reveal.js" defer></script>
 </head>
 <body>
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="education.html" class="nav-brand"><span class="lang-en">Chenmiao He</span><span class="lang-cn">何晨苗</span></a>
-      <div class="nav-links">
-        <a href="education.html"><span class="lang-en">Home</span><span class="lang-cn">首页</span></a>
-        <a href="sports.html"><span class="lang-en">Sports Professional</span><span class="lang-cn">体育专业经历</span></a>
-        <a href="data-science.html"><span class="lang-en">Project Presentation</span><span class="lang-cn">项目汇报</span></a>
-        <a href="achievements.html"><span class="lang-en">Selected Achievements</span><span class="lang-cn">代表成果</span></a>
-        <a href="cv.html" class="active"><span class="lang-en">CV Download</span><span class="lang-cn">简历下载</span></a>
-        <span class="lang-switch">
-          <button data-lang="en">EN</button>
-          <button data-lang="cn">中文</button>
+<a class="skip-link" href="#main"><span class="lang-en">Skip to content</span><span class="lang-cn">跳到正文</span></a>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html"><span class="mark" aria-hidden="true"></span><span class="lang-en">CHENMIAO HE</span><span class="lang-cn">何晨苗</span></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="lang-en">Menu</span><span class="lang-cn">菜单</span></button>
+    <div class="nav__menu" id="nav-menu">
+        <a class="nav__link" href="index.html"><span class="lang-en">Home</span><span class="lang-cn">首页</span></a>
+        <a class="nav__link" href="research.html"><span class="lang-en">Research</span><span class="lang-cn">科研</span></a>
+        <a class="nav__link" href="boxing.html"><span class="lang-en">Sport</span><span class="lang-cn">体育专业</span></a>
+        <a class="nav__link" href="awards.html"><span class="lang-en">Honours</span><span class="lang-cn">荣誉证书</span></a>
+        <a class="nav__link is-active" href="cv.html"><span class="lang-en">CV</span><span class="lang-cn">简历</span></a>
+        <span class="lang-switch" role="group" aria-label="Language / 语言">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="cn" aria-pressed="false">中文</button>
         </span>
-      </div>
     </div>
-  </nav>
+  </div>
+</nav>
 
-  <main class="page cv">
+<main class="page" id="main">
 
-    <!-- header -->
-    <header class="page-header">
-      <h1 class="page-name">
-        <span class="lang-en">CHENMIAO HE</span>
-        <span class="lang-cn">何 晨 苗</span>
-      </h1>
-      <p class="page-sub">
-        <span class="lang-en">Research Interests: Boxing Match-Performance Analysis · Motor Skill Development &amp; Analysis · Tactical Strength &amp; Conditioning</span>
-        <span class="lang-cn">研究方向：拳击比赛表现分析；运动技能的发展与分析；战术体能训练</span>
-      </p>
-      <p class="page-contact">
-        <span class="lang-en">Born Aug 2001 · Han · +86 158-9747-2620 · chenmiaohe7@gmail.com</span>
-        <span class="lang-cn">出生年月 2001.08 · 汉族 · 手机 15897472620 · 邮箱 chenmiaohe7@gmail.com</span>
-      </p>
-    </header>
+  <header class="hero">
+    <h1 class="section__title reveal"><span class="lang-en">Curriculum Vitae</span><span class="lang-cn">个人简历</span></h1>
+    <p class="hero__lede reveal"><span class="lang-en">A one-page overview. Download the full PDF (in Chinese) for details; for anything not covered here, email is the fastest route.</span><span class="lang-cn">一页纸概览。完整版请下载中文简历 PDF；此处未涵盖的内容，邮件联系最快。</span></p>
+  </header>
 
-    <div class="cv-actions">
-      <a class="cv-btn" href="HeChenmiao_CV_Chinese.pdf" download>
-        <span class="lang-en">↓ Download CV (PDF)</span>
-        <span class="lang-cn">↓ 下载简历 PDF</span>
-      </a>
+
+  <div class="hero__actions reveal">
+    <a class="btn btn--primary" href="HeChenmiao_CV_Chinese.pdf"><span class="lang-en">Download CV (PDF, Chinese)</span><span class="lang-cn">下载中文简历 PDF</span> <span class="arrow" aria-hidden="true">↓</span></a>
+    <a class="btn" href="mailto:chenmiaohe7@gmail.com"><span class="lang-en">Email me</span><span class="lang-cn">邮件联系</span> <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+
+
+  <section class="section" aria-labelledby="sec-01">
+    <div class="section__head reveal">
+      <p class="label section__num">01</p>
+      <h2 class="section__title" id="sec-01"><span class="lang-en">Education</span><span class="lang-cn">教育背景</span></h2>
     </div>
 
-    <!-- ============ EDUCATION ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Education</span><span class="lang-cn">教育背景</span>
-      </h2>
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2023 – 2026</span><span class="lang-cn">2023 – 2026</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Beijing Sport University</span><span class="lang-cn">北京体育大学</span></h3>
+      <p class="entry__meta"><span class="lang-en">Master&rsquo;s programme, Physical Education and Training (research track) · Sports Coaching College</span><span class="lang-cn">体育教育训练学 学术型硕士 · 竞技体育学院</span></p>
+    </div>
+  </article>
 
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">Beijing Sport University</span>
-            <span class="lang-cn">北京体育大学</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">Sept 2023 – Jun 2026</span><span class="lang-cn">2023.09 – 2026.06</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">M.Sc., Physical Education and Training</span>
-          <span class="lang-cn">体育教育训练学 · 硕士研究生</span>
-        </div>
-        <div class="cv-line">
-          <span class="lang-en"><strong>Core Courses:</strong> Research Methods in Sport Science · Principles of Sport Training · Advanced Sport Psychology · Principles of Strength &amp; Conditioning · Physical Education Curriculum &amp; Instruction · Motor Learning &amp; Control.</span>
-          <span class="lang-cn"><strong>核心课程：</strong>体育科研方法、运动训练学原理、高级运动心理学、体能训练原理、体育课程与教学、动作的学习与控制。</span>
-        </div>
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2025 – 2026</span><span class="lang-cn">2025 – 2026</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Springfield College, USA</span><span class="lang-cn">美国春田学院</span></h3>
+      <p class="entry__meta"><span class="lang-en">Visiting Scholar · funded by the China Scholarship Council (CSC)</span><span class="lang-cn">访问学者 · 国家留学基金委（CSC）公派</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">Big data in sport science, motor skill development and analysis, cognitive assessment, social survey research, evidence-based practice, sports genetics</span><span class="lang-cn">体育科学中的大数据、运动技能的发展与分析、认知评估、社会调查研究、循证实践、运动基因学</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2019 – 2023</span><span class="lang-cn">2019 – 2023</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Hunan Normal University, Shuda College</span><span class="lang-cn">湖南师范大学树达学院</span></h3>
+      <p class="entry__meta"><span class="lang-en">Bachelor of Education, Social Sports Guidance and Management</span><span class="lang-cn">社会体育指导与管理专业 教育学学士</span></p>
+    </div>
+  </article>
+
+  </section>
+
+
+  <section class="section" aria-labelledby="sec-02">
+    <div class="section__head reveal">
+      <p class="label section__num">02</p>
+      <h2 class="section__title" id="sec-02"><span class="lang-en">Experience</span><span class="lang-cn">主要经历</span></h2>
+    </div>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2026</span><span class="lang-cn">2026</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Performance Testing &amp; Sports Intelligence</span><span class="lang-cn">体能测试与体育情报</span></h3>
+      <p class="entry__meta"><span class="lang-en">Professional teams · football, curling and others</span><span class="lang-cn">专业运动队 · 足球、冰壶等</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">Organises test days: scheduling, group and station rotation, equipment operation</span><span class="lang-cn">组织测试日：时间安排、分组与分点位轮转、器材操作</span></li>
+        <li><span class="lang-en">Tests include body composition, sprint and agility, IMTP, CMJ, hamstring and grip strength, 6 s power, 3-minute aerobic, upper-body Wingate, balance (YBT, BESS) and joint range of motion</span><span class="lang-cn">测试项目包括身体成分、冲刺与敏捷、IMTP、CMJ、腘绳肌与握力、6 秒爆发力、3 分钟有氧、上肢 Wingate、平衡（YBT、BESS）与关节活动度</span></li>
+        <li><span class="lang-en">Sports-intelligence gathering and report writing</span><span class="lang-cn">体育情报搜集与报告撰写</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2025</span><span class="lang-cn">2025</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Competition Organisation &amp; Management</span><span class="lang-cn">竞赛组织与管理</span></h3>
+      <p class="entry__meta"><span class="lang-en">Chinese Boxing Association</span><span class="lang-cn">中国拳击协会</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">2025 National University Boxing Championships and the national intermediate and senior boxing coach training course: end-to-end organisation</span><span class="lang-cn">2025 年全国大学生拳击锦标赛、全国中高级拳击教练员培训班全流程组织</span></li>
+        <li><span class="lang-en">International registration of athletes, translation of foreign-language documents, hosting of international referees</span><span class="lang-cn">运动员国际赛事参赛资格注册、外文材料翻译、国际裁判来华接待</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2025 – 2026</span><span class="lang-cn">2025 – 2026</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Assistant Coach, Boxing</span><span class="lang-cn">拳击助理教练</span></h3>
+      <p class="entry__meta"><span class="lang-en">Springfield Boxing Team, USA</span><span class="lang-cn">美国春田市拳击队</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">Refereed training bouts and competitions; helped plan daily training and analysed fitness-test data</span><span class="lang-cn">担任队内训练赛及比赛裁判；协助制定日常训练计划，分析体能测试数据</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2023 – 2024</span><span class="lang-cn">2023 – 2024</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Assistant Coach, Boxing</span><span class="lang-cn">拳击助理教练</span></h3>
+      <p class="entry__meta"><span class="lang-en">Beijing Sport University Affiliated Competitive Sports School</span><span class="lang-cn">北京体育大学附属竞技体育学校</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">Youth boxing fundamentals and technical-tactical video review; competition logistics</span><span class="lang-cn">青少年拳击基础技术教学与技战术视频复盘；参赛后勤保障</span></li>
+      </ul>
+    </div>
+  </article>
+
+  </section>
+
+
+  <section class="section" aria-labelledby="sec-03">
+    <div class="section__head reveal">
+      <p class="label section__num">03</p>
+      <h2 class="section__title" id="sec-03"><span class="lang-en">Research</span><span class="lang-cn">科研概要</span></h2>
+    </div>
+
+  <article class="entry reveal">
+    <p class="label entry__date"><span class="lang-en">2024 – 2026</span><span class="lang-cn">2024 – 2026</span></p>
+    <div>
+      <h3 class="entry__title"><span class="lang-en">Technical performance and results in women&rsquo;s 57 kg boxing at the Paris 2024 Olympic Games</span><span class="lang-cn">巴黎奥运会女子拳击 57 公斤级技术表现差异与成绩相关性研究</span></h3>
+      <p class="entry__meta"><span class="lang-en">Master&rsquo;s thesis · Beijing Sport University</span><span class="lang-cn">硕士学位论文 · 北京体育大学</span></p>
+      <ul class="entry__list">
+        <li><span class="lang-en">2 oral presentations in 2026: the ICSPAH Annual Conference (Best Oral Presentation) and the Harvard China Education Symposium</span><span class="lang-cn">2026 年会议口头报告 2 次：国际华人体育与健康年会（最佳口头汇报奖）、哈佛中国教育论坛</span></li>
+        <li><span class="lang-en">Co-author of a systematic review and meta-analysis on physical activity and digital addiction (manuscript in preparation)</span><span class="lang-cn">合作完成身体活动与数字成瘾的系统综述与 Meta 分析（待投）</span></li>
+      </ul>
+    </div>
+  </article>
+
+    <div class="reveal">
+      <p class="label label--accent"><span class="lang-en">Skills</span><span class="lang-cn">专业技能</span></p>
+      <ul class="tags"><li class="tag">R</li><li class="tag">Python</li><li class="tag">SQL</li><li class="tag"><span class="lang-en">Vald force plates</span><span class="lang-cn">Vald 测力台</span></li><li class="tag">Biodex</li><li class="tag">Wattbike</li><li class="tag">Monark</li><li class="tag"><span class="lang-en">TOEFL 92</span><span class="lang-cn">托福 92</span></li><li class="tag"><span class="lang-en">Putonghua Level 2-B</span><span class="lang-cn">普通话二级乙等</span></li></ul>
+    </div>
+  </section>
+
+
+  <section class="section section--last" aria-labelledby="sec-04">
+    <div class="section__head reveal">
+      <p class="label section__num">04</p>
+      <h2 class="section__title" id="sec-04"><span class="lang-en">Contact</span><span class="lang-cn">联系方式</span></h2>
+    </div>
+
+    <div class="contact">
+      <div class="contact__row reveal">
+        <p class="label"><span class="lang-en">Email</span><span class="lang-cn">邮箱</span></p>
+        <p class="contact__value"><a class="link" href="mailto:chenmiaohe7@gmail.com">chenmiaohe7@gmail.com</a></p>
       </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">Springfield College, USA</span>
-            <span class="lang-cn">美国春田学院</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">Aug 2025 – Jun 2026</span><span class="lang-cn">2025.08 – 2026.06</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">Physical Education and Training · CSC-Sponsored Visiting Scholar</span>
-          <span class="lang-cn">体育教育训练学 · 国家公派访学</span>
-        </div>
-        <div class="cv-line">
-          <span class="lang-en"><strong>Core Courses:</strong> Big Data in Sport Science · Motor Skill Development &amp; Analysis · Cognitive Assessment · Social Investigation · Evidence-Based Practice · Sports Genetics.</span>
-          <span class="lang-cn"><strong>核心课程：</strong>体育科学中的大数据、运动技能的发展与分析、认知评估、社会调查研究、循证实践、运动基因学。</span>
-        </div>
+      <div class="contact__row reveal">
+        <p class="label"><span class="lang-en">GitHub</span><span class="lang-cn">GitHub</span></p>
+        <p class="contact__value"><a class="link" href="https://github.com/hammer-he" rel="me noopener">hammer-he</a></p>
       </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">Hunan Normal University</span>
-            <span class="lang-cn">湖南师范大学</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">Sept 2019 – Jun 2023</span><span class="lang-cn">2019.09 – 2023.06</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">B.Ed., Community Sports Organization and Management</span>
-          <span class="lang-cn">社会体育组织与管理 · 本科</span>
-        </div>
-        <div class="cv-line">
-          <span class="lang-en"><strong>Core Courses:</strong> Basketball · Tennis · Badminton · Karate · Dance Sport · Cheerleading · Swimming.</span>
-          <span class="lang-cn"><strong>核心课程：</strong>篮球、网球、羽毛球、空手道、体育舞蹈、啦啦操、游泳。</span>
-        </div>
+      <div class="contact__row reveal">
+        <p class="label"><span class="lang-en">Full CV</span><span class="lang-cn">完整简历</span></p>
+        <p class="contact__value"><a class="link" href="HeChenmiao_CV_Chinese.pdf"><span class="lang-en">Download PDF (Chinese) ↓</span><span class="lang-cn">下载中文版 PDF ↓</span></a></p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ============ SERVICE EXPERIENCE ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Service Experience</span><span class="lang-cn">服务经历</span>
-      </h2>
+</main>
 
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">Chinese Boxing Association</span>
-            <span class="lang-cn">中国拳击协会</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">May 2025 – Aug 2025</span><span class="lang-cn">2025.05 – 2025.08</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">Competition Organization &amp; Management</span>
-          <span class="lang-cn">竞赛组织与管理</span>
-        </div>
-        <div class="entry-body">
-          <ul>
-            <li>
-              <span class="lang-en">Participated in the end-to-end organization of national-level boxing events including the 2025 National Collegiate Boxing Championship and the National Senior / Advanced Boxing Coach Certification Program — responsible for event coordination, staffing, and on-site execution.</span>
-              <span class="lang-cn">参与 2025 年全国大学生拳击锦标赛及全国中高级拳击教练员培训班等全流程组织工作，负责赛事对接、人员协调及现场执行。</span>
-            </li>
-            <li>
-              <span class="lang-en">Handled the association's foreign-affairs liaison and translation work, including international-competition athlete registration, translation of foreign-language materials, and reception / coordination for international referees in China.</span>
-              <span class="lang-cn">承担协会外事联络与翻译工作，负责运动员国际赛事参赛资格注册、外文材料翻译及国际裁判来华工作接待与协调。</span>
-            </li>
-          </ul>
-        </div>
-      </div>
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <p class="footer__name"><span class="lang-en">Chenmiao He</span><span class="lang-cn">何晨苗</span></p>
+      <p class="footer__blurb"><span class="lang-en">Boxer, boxing referee and sport-science researcher working on match-performance analysis and motor skill development.</span><span class="lang-cn">拳击运动员、拳击裁判员、运动科学研究者——关注拳击比赛表现分析与运动技能的发展。</span></p>
+    </div>
+    <div class="footer__col">
+      <p class="label"><span class="lang-en">Site</span><span class="lang-cn">站内</span></p>
+      <ul>
+        <li><a href="research.html"><span class="lang-en">Research</span><span class="lang-cn">科研成果</span></a></li>
+        <li><a href="boxing.html"><span class="lang-en">Sport &amp; Coaching</span><span class="lang-cn">体育专业经历</span></a></li>
+        <li><a href="awards.html"><span class="lang-en">Honours &amp; Certificates</span><span class="lang-cn">荣誉与证书</span></a></li>
+        <li><a href="cv.html"><span class="lang-en">Curriculum Vitae</span><span class="lang-cn">个人简历</span></a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="label"><span class="lang-en">Elsewhere</span><span class="lang-cn">站外</span></p>
+      <ul>
+        <li><a href="mailto:chenmiaohe7@gmail.com">chenmiaohe7@gmail.com</a></li>
+        <li><a href="https://github.com/hammer-he" rel="me noopener">GitHub · hammer-he</a></li>
+        <li><a href="HeChenmiao_CV_Chinese.pdf"><span class="lang-en">Download CV (PDF, Chinese)</span><span class="lang-cn">下载中文简历 PDF</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__base">
+    <p class="label">© 2026 <span class="lang-en">Chenmiao He</span><span class="lang-cn">何晨苗</span></p>
+    <p class="label">hammer-he.github.io</p>
+  </div>
+</footer>
 
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">Springfield Boxing Team (USA)</span>
-            <span class="lang-cn">美国春田市拳击队</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">Oct 2025 – Mar 2026</span><span class="lang-cn">2025.10 – 2026.03</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">Assistant Coach</span><span class="lang-cn">助理教练</span>
-        </div>
-        <div class="entry-body">
-          <ul>
-            <li><span class="lang-en">Officiated intra-club training matches and bouts, performing referee duties to ensure orderly and fair competition.</span><span class="lang-cn">担任队内训练赛及比赛的裁判，履行裁判职责，确保赛事有序公正进行。</span></li>
-            <li><span class="lang-en">Assisted the head coach in designing and executing daily training plans; collected and analyzed athletes' physical-fitness testing data.</span><span class="lang-cn">协助主教练制定并执行日常训练计划，采集并分析运动员体能测试数据。</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <div class="entry-title">
-            <span class="lang-en">BSU Affiliated School of Competitive Athletics</span>
-            <span class="lang-cn">北京体育大学附属竞技体育学校</span>
-          </div>
-          <div class="entry-date"><span class="lang-en">Oct 2023 – Jun 2024</span><span class="lang-cn">2023.10 – 2024.06</span></div>
-        </div>
-        <div class="entry-degree">
-          <span class="lang-en">Assistant Coach</span><span class="lang-cn">助理教练</span>
-        </div>
-        <div class="entry-body">
-          <ul>
-            <li><span class="lang-en">Delivered foundational boxing-technique instruction to youth athletes; assisted with tactical video-review sessions.</span><span class="lang-cn">参与青少年拳击基础技术教学，辅助开展技战术视频复盘工作。</span></li>
-            <li><span class="lang-en">Managed logistical support for athletes' competition participation.</span><span class="lang-cn">负责运动员参赛的后勤保障工作。</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ RESEARCH ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Research</span><span class="lang-cn">科研经历</span>
-      </h2>
-      <div class="entry-body">
-        <ul>
-          <li>
-            <span class="lang-en">"Technical Performance Differences and Their Correlation with Competition Outcomes in Women's 57 kg Boxing at the Paris 2024 Olympics." Beijing Sport University, 2026.</span>
-            <span class="lang-cn">巴黎奥运会女子拳击 57 公斤级技术表现差异与成绩相关性研究。北京体育大学，2026。</span>
-          </li>
-          <li>
-            <span class="lang-en">"A Study on the Development Sequence of the Step-In Lead Straight Punch in Boxing." International Chinese Society for Physical Activity and Health Annual Conference, 2026.</span>
-            <span class="lang-cn">拳击上步前手直拳发展序列建立研究。国际华人体育与健康年会，2026。</span>
-          </li>
-          <li>
-            <span class="lang-en">"Career-Development Challenges Faced by Newly Recruited Female Physical Education Teachers." Harvard China Education Forum, 2026.</span>
-            <span class="lang-cn">新入职女性体育教师的职业困境研究。哈佛中国教育论坛，2026。</span>
-          </li>
-          <li>
-            <span class="lang-en">Luo, Y., He, C., Ma, J., et al. "The Relationship between Physical Activity and Digital Addiction: A Systematic Review and Meta-Analysis." Manuscript in preparation, 2026.</span>
-            <span class="lang-cn">罗严、何晨苗、马佳艺等。身体活动与数字成瘾的关联：系统综述与 Meta 分析。待投，2026。</span>
-          </li>
-          <li>
-            <span class="lang-en">"A Survey on the Current State of Boxing Clubs in Changsha, Hunan Province." Hunan Normal University, 2023.</span>
-            <span class="lang-cn">湖南省长沙市拳击俱乐部发展现状调查研究。湖南师范大学，2023。</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ ATHLETIC COMPETITION ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Athletic Competition Experience</span><span class="lang-cn">运动竞赛经历</span>
-      </h2>
-      <div class="entry-body">
-        <ul>
-          <li><span class="lang-en">2025–2026 New England Collegiate Rugby Conference (USA) · <strong>Starting Player</strong>.</span><span class="lang-cn">2025–2026 赛季美国新英格兰地区大学生英式橄榄球联赛 · <strong>主力队员</strong>。</span></li>
-          <li><span class="lang-en">2025 Khabarovsk International Boxing Invitational · <strong>Outstanding Athlete</strong>.</span><span class="lang-cn">2025 年哈巴罗夫斯克国际拳击邀请赛 · <strong>优秀运动员</strong>。</span></li>
-          <li><span class="lang-en">2024 National Collegiate Boxing Championship (China) · <strong>Champion</strong>.</span><span class="lang-cn">2024 年中国大学生拳击锦标赛 · <strong>冠军</strong>。</span></li>
-          <li><span class="lang-en">2024 Beijing Sport University Boxing Competition · <strong>Champion</strong>.</span><span class="lang-cn">2024 年北京体育大学拳击比赛 · <strong>冠军</strong>。</span></li>
-          <li><span class="lang-en">2022 Hunan Normal University Basketball Competition · <strong>Champion</strong>.</span><span class="lang-cn">2022 年湖南师范大学篮球比赛 · <strong>冠军</strong>。</span></li>
-          <li><span class="lang-en">2022 Changsha Municipal Baseball / Softball League · <strong>Champion</strong>.</span><span class="lang-cn">2022 年长沙市棒垒球联赛 · <strong>冠军</strong>。</span></li>
-          <li><span class="lang-en">2016 Yongzhou City Games Basketball Competition · <strong>Champion</strong>.</span><span class="lang-cn">2016 年永州市市运会篮球比赛 · <strong>冠军</strong>。</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ PROFESSIONAL SKILLS ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Professional Skills</span><span class="lang-cn">专业技能</span>
-      </h2>
-      <div class="entry-body">
-        <ul>
-          <li><strong><span class="lang-en">Data Analysis &amp; Visualization</span><span class="lang-cn">数据分析与可视化</span>:</strong>
-            <span class="lang-en">Proficient in R, Python, and SQL for data analysis and visualization.</span>
-            <span class="lang-cn">熟练使用 R、Python、SQL 进行数据分析与可视化。</span>
-          </li>
-          <li><strong><span class="lang-en">AI &amp; Web Development</span><span class="lang-cn">AI 与网页开发</span>:</strong>
-            <span class="lang-en">Use AI tools to build websites and data-presentation pages.</span>
-            <span class="lang-cn">运用 AI 工具进行网页搭建与数据展示页面开发。</span>
-          </li>
-          <li><strong><span class="lang-en">Languages</span><span class="lang-cn">语言能力</span>:</strong>
-            <span class="lang-en">Mandarin (Level II-B, Putonghua); English (TOEFL 92) — able to independently translate professional materials and communicate at international competitions.</span>
-            <span class="lang-cn">普通话二级乙等；托福 92 分，可独立承担英文资料翻译与国际赛事沟通。</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ HONORS, SCHOLARSHIPS & CERTIFICATIONS ============ -->
-    <section class="section">
-      <h2 class="section-title">
-        <span class="lang-en">Honors, Scholarships &amp; Certifications</span><span class="lang-cn">荣誉奖项与资格证书</span>
-      </h2>
-      <div class="entry-body">
-        <ul>
-          <li><strong><span class="lang-en">Scholarships</span><span class="lang-cn">奖学金</span>:</strong>
-            <span class="lang-en">China Scholarship Council Fellowship (2025–2026); Springfield College Henry Scholarship (2026).</span>
-            <span class="lang-cn">国家留学基金委员会奖学金（2025–2026）；美国春田学院亨利奖学金（2026）。</span>
-          </li>
-          <li><strong><span class="lang-en">Certifications</span><span class="lang-cn">资格证书</span>:</strong>
-            <span class="lang-en">Massachusetts K-12 Physical Education Teacher License (USA); NSCA Tactical Strength &amp; Conditioning Facilitator (USA); USA Boxing Certified Referee; AHA CPR / AED Certification; Grade II National Boxing Athlete (China); Grade II National Boxing Referee (China); Grade II National Badminton Referee (China); National Rope-Skipping (Freestyle) Social Sport Instructor (China).</span>
-            <span class="lang-cn">美国马萨诸塞州 K-12 体育教师资格证；美国体能协会战术体能指导员；美国拳击协会认证裁判；美国心脏协会心肺复苏 / 体外除颤急救证书；国家二级拳击运动员；国家二级拳击裁判员；国家二级羽毛球裁判员；国家花样跳绳社会指导员。</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <footer class="footer" style="margin-top:48px; padding-top:18px; border-top:1px solid var(--rule-soft); font-size:12px; color:var(--muted); text-align:center;">
-      <span class="lang-en">Last updated: 2026 · chenmiaohe7@gmail.com</span>
-      <span class="lang-cn">最后更新：2026 · chenmiaohe7@gmail.com</span>
-    </footer>
-
-  </main>
 </body>
 </html>
